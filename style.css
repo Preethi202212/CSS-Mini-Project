@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    color: gold;
+    background-color: black;
+    text-align: center;
+}
+li{
+    display: inline;
+    
+}
+.box{
+    border-width: 2px;
+    border-style: solid;
+    border-color: black;
+    display: inline-block;
+    width: 220px;
+}
+.products{
+    text-align: center;
+    margin-top: 25px;
+    
+}
+h3{
+    color: gray;
+    background-color: black;
+    padding: 5px;
+    margin-top: 5px;
+    margin-left: 5px;
+    margin-right: 5px;
+    cursor: pointer;
+    
+}
+h3:hover{
+    color: white;
+    background-color: black;
+}
+form{
+    color: white;
+    background-color: black;
+}
+h4{
+    color: black;
+    background-color: gold;
+    padding: 10px;
+}
+
+
